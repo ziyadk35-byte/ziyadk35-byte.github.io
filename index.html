@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziyad Khaled Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Cormorant+Garamond:wght@500;700&family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,800&family=JetBrains+Mono:wght@400;700&family=Sora:wght@300;600;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Plan: one page whose whole skin (background, ink, accent) morphs into each project's identity as it scrolls into view. Quiet base, loud projects. Single committed world per section, so no light/dark split. */
+@property --bg{syntax:"<color>";inherits:true;initial-value:#0a0c12}@property --ink{syntax:"<color>";inherits:true;initial-value:#eef1f7}@property --acc{syntax:"<color>";inherits:true;initial-value:#7c9cff}@property --mute{syntax:"<color>";inherits:true;initial-value:#98a0b3}
+:root{--bg:#0a0c12;--ink:#eef1f7;--mute:#98a0b3;--acc:#7c9cff;--card:#131722;--line:rgba(238,241,247,.13);--display:"Plus Jakarta Sans","Figtree",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:dark}
+body[data-theme="dozo"]{--bg:#9d1b1b;--ink:#fffcf5;--mute:#f1cdc4;--acc:#f6dcaa;--card:#b32a2a;--line:rgba(255,252,245,.24)}
+body[data-theme="freshyard"]{--bg:#f1f6f0;--ink:#14245a;--mute:#55607f;--acc:#12924a;--card:#ffffff;--line:rgba(20,36,90,.15)}
+body[data-theme="egygreen"]{--bg:#0f3d2e;--ink:#f1f6e8;--mute:#a8c6b3;--acc:#bfe873;--card:#15493a;--line:rgba(241,246,232,.2)}
+body[data-theme="aluglass"]{--bg:#0c110e;--ink:#eef3ea;--mute:#9aa89c;--acc:#86d63f;--card:#151c17;--line:rgba(238,243,234,.16)}
+body[data-theme="it"]{--bg:#090e1c;--ink:#d3e1ff;--mute:#8192b8;--acc:#ffb224;--card:#111a30;--line:rgba(211,225,255,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);transition:--bg .8s ease,--ink .8s ease,--acc .8s ease,--mute .8s ease;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(70vw 60vh at 88% -8%,color-mix(in srgb,var(--acc) 26%,transparent),transparent 68%),radial-gradient(55vw 55vh at -12% 55%,color-mix(in srgb,var(--acc) 13%,transparent),transparent 70%),radial-gradient(50vw 40vh at 60% 110%,color-mix(in srgb,var(--acc) 12%,transparent),transparent 70%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(color-mix(in srgb,var(--ink) 6%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--ink) 6%,transparent) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000 20%,transparent 75%)}
+a{color:inherit}h1,h2,h3,p{margin:0}h1,h2,h3{text-wrap:balance}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.eyebrow{font:700 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);transition:color .8s}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html.js .rv{opacity:.25;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+html.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#bar{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:var(--acc);z-index:30;transition:background-color .8s}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:border-color .8s}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.logo{font:800 19px/1 var(--display);text-decoration:none;letter-spacing:-.02em}
+.logo i{font-style:normal;color:var(--acc);transition:color .8s}
+nav ul{display:flex;gap:clamp(12px,2.4vw,28px);list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
+nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
+#now{font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);min-width:9ch;text-align:right;transition:color .8s}
+@media(max-width:560px){#now{display:none}.logo{font-size:16px}nav ul{gap:12px;font-size:13px}nav .wrap{gap:10px}}@media(max-width:380px){nav ul li:first-child{display:none}}
+</style>
+<div id="bar"></div>
+<nav><div class="wrap">
+  <a class="logo" href="#top">ziyad<i>.</i>khaled</a>
+  <ul><li><a href="#skills">Skills</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+  <span id="now">Portfolio</span>
+</div></nav>
+
+<style>
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(40px,6vw,72px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font:800 clamp(42px,6.2vw,84px)/1 var(--display);letter-spacing:-.035em;margin:18px 0 20px}
+.hero h1 span{display:inline-block;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 span+span{animation-delay:.12s;color:var(--acc)}
+@keyframes rise{from{transform:translateY(28px);opacity:.2}}
+.role{font:500 clamp(18px,2vw,23px)/1.35 var(--display);display:flex;flex-wrap:wrap;gap:.35em;color:var(--ink)}
+.role b{color:var(--acc);font-weight:700;border-bottom:2px solid var(--acc);min-width:6ch;display:inline-block;transition:opacity .3s,transform .3s}
+.role b.out{opacity:0;transform:translateY(10px)}
+.hero p.lead{max-width:56ch;color:var(--mute);margin-top:18px;font-size:17px}
+.hbtn{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;background:var(--acc);color:var(--bg);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px -12px var(--acc)}
+.btn.gh{background:none;color:var(--ink);border:1px solid var(--line)}.btn.gh:hover{box-shadow:none;border-color:var(--ink)}
+.col{position:relative;aspect-ratio:1/.86;min-width:0}
+.col img{position:absolute;height:auto;box-shadow:0 30px 60px -24px rgba(0,0,0,.75);border:1px solid var(--line)}
+.col .b1{right:0;top:2%;width:84%;border-radius:12px;rotate:2deg;animation:fl 7s ease-in-out infinite}
+.col .b2{left:0;bottom:8%;width:68%;border-radius:12px;rotate:-3deg;animation:fl 8s ease-in-out -2s infinite}
+.col .b3{right:7%;bottom:0;width:25%;border-radius:20px;border:5px solid #0c0c0f;animation:fl 6s ease-in-out -4s infinite}
+@keyframes fl{50%{translate:0 -12px}}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}.col{max-width:520px}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(30px,4vw,48px);padding-top:22px;border-top:1px solid var(--line)}
+.stats b{font:800 clamp(28px,3.4vw,42px)/1 var(--display);letter-spacing:-.03em;display:block}
+.stats span{color:var(--mute);font-size:14px;line-height:1.35;display:block;margin-top:6px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:clamp(26px,5vw,58px)}
+.sw{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:104px;padding:14px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;overflow:hidden;border:1px solid rgba(255,255,255,.12);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;animation:rise .8s both;animation-delay:calc(.25s + var(--i)*.07s)}
+.sw small{font:400 11px/1.3 var(--mono);opacity:.8;margin-top:4px}
+.sw em{position:absolute;top:12px;left:14px;font:700 11px var(--mono);font-style:normal;opacity:.7}
+.sw:hover{transform:translateY(-8px) rotate(-1.5deg);box-shadow:0 18px 30px -14px rgba(0,0,0,.45)}
+@media(max-width:860px){.swatches{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:460px){.swatches{grid-template-columns:repeat(2,1fr)}}
+</style>
+<header class="hero" id="top" data-theme="base" data-name="Portfolio"><div class="wrap">
+  <div class="hgrid"><div>
+  <p class="eyebrow">IT Specialist · Web &amp; Flutter Developer · Egypt</p>
+  <h1><span>Ziyad</span> <span>Khaled</span></h1>
+  <p class="role">I build <b id="rot">websites</b> and run the IT behind them.</p>
+  <p class="lead">Since 2019 I have kept schools, accounting firms and private companies running: networks, servers, firewalls and backups. On the same desk I build business websites and a production Flutter app with a Node.js back end.</p>
+  <div class="hbtn"><a class="btn" href="#work">See my work</a><a class="btn gh" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="col" aria-hidden="true"><img class="b1" src="ag-1.jpg" width="1120" height="700" alt=""><img class="b2" src="fy-1.jpg" width="1120" height="700" alt=""><img class="b3" src="dz-2.jpg" width="540" height="1206" alt=""></div></div>
+  <div class="stats"><div><b>7+</b><span>years in IT, since 2019</span></div><div><b>9</b><span>companies and schools supported</span></div><div><b>7</b><span>websites and apps built</span></div><div><b>2</b><span>tracks trained: MCSA, CCNA</span></div></div>
+  <div class="swatches" aria-label="Projects">
+    <a class="sw" style="--i:0;background:#9d1b1b;color:#fffcf5" href="#dozo"><em>01</em>Dozo Café<small>Flutter app + back end</small></a>
+    <a class="sw" style="--i:1;background:#14245a;color:#fff" href="#freshyard"><em>02</em>Fresh Yard<small>Company site</small></a>
+    <a class="sw" style="--i:2;background:#0f3d2e;color:#bfe873" href="#egygreen"><em>03</em>EgyGreen<small>Export site</small></a>
+    <a class="sw" style="--i:3;background:#0c110e;color:#86d63f" href="#aluglass"><em>04</em>AluGlass Egypt<small>Company site</small></a>
+    <a class="sw" style="--i:4;background:#090e1c;color:#ffb224" href="#it"><em>05</em>Backup System<small>IT automation</small></a>
+  </div>
+</div></header>
+
+<style>
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:13px 0;font:700 clamp(15px,1.6vw,19px)/1 var(--display);color:var(--mute);white-space:nowrap;transition:border-color .8s}
+.marq div{display:inline-block;animation:slide 36s linear infinite}
+.marq span{margin:0 .7em}.marq span:nth-child(even){color:var(--acc)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.skills{padding:clamp(56px,8vw,100px) 0}
+.skills h2,.sec-h{font:800 clamp(27px,3.4vw,42px)/1.12 var(--display);letter-spacing:-.025em;margin:12px 0 30px;max-width:22ch}
+.sg{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.sk{grid-column:span 2}.sk.wide{grid-column:span 3}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .35s,background-color .8s,border-color .8s}
+.sk:hover{transform:translateY(-6px)}
+.sk h3{font:700 18px/1.2 var(--display);margin-bottom:6px}
+.sk p{color:var(--mute);font-size:15px;line-height:1.5}
+.sk ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.sk li,.tags li{font:400 12px/1 var(--mono);padding:7px 9px;border:1px solid var(--line);border-radius:99px}
+@media(max-width:940px){.sg{grid-template-columns:repeat(2,1fr)}.sk,.sk.wide{grid-column:auto}}@media(max-width:520px){.sg{grid-template-columns:1fr}}
+</style>
+<div class="marq" aria-hidden="true"><div>
+  <span>Networks</span><span>✦</span><span>Windows Server</span><span>✦</span><span>Flutter</span><span>✦</span><span>Node.js</span><span>✦</span><span>Firewalls</span><span>✦</span><span>Odoo ERP</span><span>✦</span><span>Websites</span><span>✦</span>
+  <span>Networks</span><span>✦</span><span>Windows Server</span><span>✦</span><span>Flutter</span><span>✦</span><span>Node.js</span><span>✦</span><span>Firewalls</span><span>✦</span><span>Odoo ERP</span><span>✦</span><span>Websites</span><span>✦</span>
+</div></div>
+<section class="skills" id="skills" data-theme="base" data-name="Skills"><div class="wrap">
+  <p class="eyebrow">Core skills</p>
+  <h2>Infrastructure and software, one person.</h2>
+  <div class="sg">
+    <div class="sk rv"><h3>Networking</h3><ul><li>LAN/WAN design</li><li>Branch connectivity</li><li>TCP/IP</li><li>DHCP</li><li>DNS</li><li>Routers</li><li>MikroTik</li></ul></div>
+    <div class="sk rv"><h3>Systems &amp; servers</h3><ul><li>Windows Server</li><li>Active Directory</li><li>File sharing</li><li>Exchange</li><li>Backup &amp; recovery</li></ul></div>
+    <div class="sk rv"><h3>Security &amp; CCTV</h3><ul><li>Sophos Firewall</li><li>MikroTik Firewall</li><li>CCTV setup</li><li>DVR repair</li></ul></div>
+    <div class="sk rv"><h3>Hardware &amp; software</h3><ul><li>Windows 10/11</li><li>PC &amp; laptop repair</li><li>Printers</li><li>MS Office</li><li>Remote support</li></ul></div>
+    <div class="sk rv"><h3>Web development</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>WordPress</li><li>cPanel</li><li>Domains</li><li>Business email</li><li>Hosting</li></ul></div>
+    <div class="sk rv"><h3>Mobile &amp; back end</h3><ul><li>Flutter (Android)</li><li>Node.js / Express</li><li>MySQL</li><li>REST APIs</li><li>Socket.io</li><li>Firebase</li></ul></div>
+    <div class="sk rv wide"><h3>ERP</h3><ul><li>Odoo user support</li><li>Access rights</li><li>Workflows</li><li>Printing &amp; reports</li></ul></div>
+    <div class="sk rv wide"><h3>Training &amp; languages</h3><ul><li>MCSA · Windows Server Administration</li><li>CCNA · Networking Fundamentals</li><li>Arabic · native</li><li>English · professional</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.proj{padding:clamp(64px,9vw,120px) 0;position:relative}
+.proj .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,70px);align-items:center}
+.proj:nth-of-type(even) .copy{order:2}
+.num{font:700 13px var(--mono);color:var(--mute);letter-spacing:.1em;transition:color .8s}
+.proj h2{font-size:clamp(34px,4.6vw,60px);line-height:1.02;letter-spacing:-.03em;margin:14px 0 8px}
+.kind{font-weight:600;color:var(--acc);margin-bottom:18px;transition:color .8s}
+.proj .copy>p.d{color:var(--mute);max-width:54ch;transition:color .8s}
+.pts{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;max-width:54ch}
+.pts li{padding-left:26px;position:relative;line-height:1.45}
+.pts li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:2px;background:var(--acc);transition:background-color .8s}
+.tags{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.tags li{transition:border-color .8s}.tags li.st{background:var(--acc);color:var(--bg);border-color:transparent;font-weight:700;transition:background-color .8s,color .8s}
+.stage{perspective:1200px;min-width:0}
+.dev{transform-style:preserve-3d;transition:transform .25s ease-out;will-change:transform}
+.note{font:400 11px var(--mono);color:var(--mute);margin-top:14px;text-align:center;transition:color .8s}
+.browser{border-radius:14px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(0,0,0,.55);background:#fff;color:#111}
+.browser .top{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#e9eaee}
+.browser .top i{width:10px;height:10px;border-radius:50%;background:#c9ccd4}
+.browser .top span{flex:1;margin-left:8px;background:#fff;border-radius:6px;padding:4px 10px;font:400 11px var(--mono);color:#666;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gal{min-width:0}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:-3px}.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;min-width:0;height:auto;aspect-ratio:16/10;object-fit:cover;scroll-snap-align:start;display:block}
+.gwrap{position:relative}
+.gwrap>button{position:absolute;top:50%;translate:0 -50%;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:18px;cursor:pointer;transition:background .2s}
+.gwrap>button:hover{background:rgba(0,0,0,.8)}.gwrap>.pv{left:10px}.gwrap>.nx{right:10px}
+.thumbs{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:8px;margin-top:12px}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:none;cursor:pointer;opacity:.55;transition:opacity .25s,border-color .25s,transform .25s}
+.thumbs button img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.thumbs button:hover{opacity:.9;transform:translateY(-3px)}.thumbs button.on{opacity:1;border-color:var(--acc)}
+@media(max-width:860px){.proj .wrap{grid-template-columns:1fr}.proj:nth-of-type(even) .copy{order:0}}
+</style>
+<main id="work">
+
+<!-- 01 DOZO -->
+<style>
+.ph .phone{width:min(250px,70vw);background:#140304;border-radius:34px;padding:9px}.ph .track{border-radius:26px}.ph .track img{aspect-ratio:540/1206}.ph .gwrap>.pv{left:-19px}.ph .gwrap>.nx{right:-19px}
+.ph .thumbs{max-width:360px;margin:14px auto 0}.ph .thumbs button img{aspect-ratio:540/1206}
+.dlogo{width:64px;height:auto;display:block;margin:16px 0 0}
+#dozo h2{font-family:"Alexandria",var(--body);font-weight:800}
+.phone{width:min(300px,78vw);margin:0 auto;background:#1a0507;border-radius:38px;padding:10px;box-shadow:0 40px 70px -28px rgba(0,0,0,.7);position:relative}
+.scr{border-radius:30px;overflow:hidden;background:#fbf1df;color:#4a0c11;font-family:"Alexandria",var(--body);padding:18px 16px 20px}
+.scr header{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:20px;letter-spacing:.06em}
+.scr header small{font:600 11px "Alexandria";background:#6b1016;color:#fbf1df;padding:5px 9px;border-radius:99px;letter-spacing:0}
+.lc{margin-top:16px;border-radius:20px;padding:16px;color:#fbf1df;background:linear-gradient(135deg,#7d151c,#3f080c);position:relative;overflow:hidden}
+.lc::after{content:"";position:absolute;inset:-40% -60%;background:linear-gradient(100deg,transparent 45%,rgba(255,255,255,.22) 50%,transparent 55%);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-40%)}100%{transform:translateX(40%)}}
+.lc .r{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.lc b{font-size:38px;line-height:1;font-weight:800}.lc span{font-size:11px;opacity:.8;display:block}
+#qr{width:74px;height:74px;background:#fbf1df;border-radius:8px;padding:6px;display:grid;grid-template-columns:repeat(11,1fr);gap:1px;flex:none}
+#qr i{background:#3f080c;border-radius:1px}#qr i.o{background:transparent}
+.pg{height:6px;border-radius:9px;background:rgba(251,241,223,.25);margin-top:14px;overflow:hidden}
+.pg i{display:block;height:100%;width:80%;background:#f3cf8a;border-radius:9px;transform-origin:left;animation:grow 3.5s ease-in-out infinite alternate}
+@keyframes grow{from{transform:scaleX(.35)}}
+.rw{display:grid;gap:8px;margin-top:14px}
+.rw div{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:14px;padding:10px 12px;font-size:13px;font-weight:600}
+.rw em{font-style:normal;font-size:11px;background:#f3cf8a;padding:4px 8px;border-radius:99px}
+.adm{display:none;position:absolute;right:-30%;bottom:9%;width:170px;background:#fbf1df;color:#4a0c11;border-radius:16px;padding:12px;font:600 11px "Alexandria";box-shadow:0 22px 40px -16px rgba(0,0,0,.6);transform:translateZ(60px);animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -10px}}
+.bars{display:flex;align-items:flex-end;gap:5px;height:54px;margin-top:8px}
+.bars i{flex:1;background:#6b1016;border-radius:3px 3px 0 0;height:var(--h);transform-origin:bottom;animation:bar 2.8s ease-in-out infinite alternate;animation-delay:calc(var(--k)*.2s)}
+@keyframes bar{from{transform:scaleY(.45)}}
+@media(max-width:560px){.adm{right:-4%}}
+</style>
+<section class="proj" id="dozo" data-theme="dozo" data-name="01 Dozo"><div class="wrap">
+  <div class="copy rv">
+    <span class="num">01 / 05</span>
+    <img class="dlogo" src="dozo-logo.png" width="240" height="320" alt="Dozo logo">
+    <h2>Dozo Café</h2>
+    <p class="kind">Multi-branch delivery app, back end and admin panel</p>
+    <p class="d">The ordering and delivery app of Dozo Café. Customers browse the menu, order and track their delivery, each order goes to the nearest branch in real time, and a loyalty card rewards every purchase.</p>
+    <ul class="pts">
+      <li>Real-time order routing to the nearest branch with Socket.io and location lookup.</li>
+      <li>Five roles: customer, cashier, driver, branch admin and super admin.</li>
+      <li>Paymob online payments, OTP password reset and Firebase push notifications.</li>
+      <li>DOZO loyalty card: every 10 EGP earns a point, 100 points is a free item, and the cashier scans the card in store.</li>
+      <li>DOZO Premium membership with lower prices across the menu.</li>
+    </ul>
+    <ul class="tags"><li class="st">Android app</li><li>Flutter</li><li>Node.js / Express</li><li>MySQL</li><li>React</li><li>Socket.io</li><li>Firebase</li><li>Paymob</li></ul>
+  </div>
+  <div class="stage flat rv"><div class="gal ph">
+    <div class="phone"><div class="gwrap"><div class="track" tabindex="0" aria-label="App screens, use left and right arrow keys"><img src="dz-1.jpg" width="540" height="1206" alt="Splash screen"><img src="dz-2.jpg" width="540" height="1206" alt="Home screen with the special offer and menu" loading="lazy"><img src="dz-3.jpg" width="540" height="1206" alt="Menu with Premium prices" loading="lazy"><img src="dz-4.jpg" width="540" height="1206" alt="Product page" loading="lazy"><img src="dz-5.jpg" width="540" height="1206" alt="DOZO loyalty card" loading="lazy"><img src="dz-6.jpg" width="540" height="1206" alt="My orders with order tracking" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screen">‹</button><button type="button" class="nx" aria-label="Next screen">›</button></div></div>
+    <div class="thumbs" style="--n:6"><button type="button" aria-label="Show screen 1: Splash screen"><img src="dz-1.jpg" width="540" height="1206" alt="" loading="lazy"></button><button type="button" aria-label="Show screen 2: Home screen with the special offer and menu"><img src="dz-2.jpg" width="540" height="1206" alt="" loading="lazy"></button><button type="button" aria-label="Show screen 3: Menu with Premium prices"><img src="dz-3.jpg" width="540" height="1206" alt="" loading="lazy"></button><button type="button" aria-label="Show screen 4: Product page"><img src="dz-4.jpg" width="540" height="1206" alt="" loading="lazy"></button><button type="button" aria-label="Show screen 5: DOZO loyalty card"><img src="dz-5.jpg" width="540" height="1206" alt="" loading="lazy"></button><button type="button" aria-label="Show screen 6: My orders with order tracking"><img src="dz-6.jpg" width="540" height="1206" alt="" loading="lazy"></button></div>
+    <p class="note">Screens from the real app</p>
+  </div></div>
+</div></section>
+
+<!-- 02 FRESH YARD -->
+<style>#freshyard h2{font-family:"Sora",sans-serif;font-weight:800;letter-spacing:-.05em}</style>
+<section class="proj" id="freshyard" data-theme="freshyard" data-name="02 Fresh Yard"><div class="wrap">
+  <div class="copy rv">
+    <span class="num">02 / 05</span>
+    <h2>Fresh Yard</h2>
+    <p class="kind">Company website for a fresh produce exporter</p>
+    <p class="d">The website of Fresh Yard, an Egyptian exporter that supplies importers, wholesalers and supermarket chains with fresh and frozen fruit and vegetables.</p>
+    <ul class="pts">
+      <li>Three product ranges: fresh fruits, fresh vegetables and frozen.</li>
+      <li>A page for every product with its season, packing and photo gallery.</li>
+      <li>Seasonal calendar showing when each crop is available, with the current month highlighted.</li>
+      <li>"In season now" card on the home page and a quote request form.</li>
+    </ul>
+    <ul class="tags"><li class="st">Company website</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+  </div>
+  <div class="stage flat rv"><div class="gal">
+    <div class="browser"><div class="top"><i></i><i></i><i></i><span>fresh-yard.com</span></div>
+      <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="fy-1.jpg" width="1120" height="700" alt="Home page hero with the in-season card"><img src="fy-2.jpg" width="1120" height="700" alt="Home page slider and company statement" loading="lazy"><img src="fy-3.jpg" width="1120" height="700" alt="Seasonal calendar page" loading="lazy"><img src="fy-4.jpg" width="1120" height="700" alt="Product ranges and certificates" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
+    <div class="thumbs" style="--n:4"><button type="button" aria-label="Show screenshot 1: Home page hero with the in-season card"><img src="fy-1.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Home page slider and company statement"><img src="fy-2.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Seasonal calendar page"><img src="fy-3.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Product ranges and certificates"><img src="fy-4.jpg" width="1120" height="700" alt="" loading="lazy"></button></div>
+    <p class="note">Screenshots of the real site</p>
+  </div></div>
+</div></section>
+
+<!-- 03 EGYGREEN -->
+<style>#egygreen h2{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(40px,5.4vw,72px)}</style>
+<section class="proj" id="egygreen" data-theme="egygreen" data-name="03 EgyGreen"><div class="wrap">
+  <div class="copy rv">
+    <span class="num">03 / 05</span>
+    <h2>EgyGreen</h2>
+    <p class="kind">Company website for a fruit and vegetable exporter</p>
+    <p class="d">The website of Egygreen, which has packed and exported fresh Egyptian produce since 2003 from its own pack-house in Sadat City to markets around the world.</p>
+    <ul class="pts">
+      <li>Home page with a live drawing of the export routes from the pack-house.</li>
+      <li>Product catalogue with varieties, season, packing and photos for each crop.</li>
+      <li>Calendar of fruits and vegetables with the current month highlighted.</li>
+      <li>Quality page with the company's certificates, and a contact page.</li>
+    </ul>
+    <ul class="tags"><li class="st">Company website</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SVG animation</li></ul>
+  </div>
+  <div class="stage flat rv"><div class="gal">
+    <div class="browser"><div class="top"><i></i><i></i><i></i><span>egygreen.com</span></div>
+      <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="eg-1.jpg" width="1120" height="700" alt="Home page hero with the export routes drawing"><img src="eg-2.jpg" width="1120" height="700" alt="Company story section" loading="lazy"><img src="eg-3.jpg" width="1120" height="700" alt="Calendar of fruits and vegetables" loading="lazy"><img src="eg-4.jpg" width="1120" height="700" alt="Vision and mission section" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
+    <div class="thumbs" style="--n:4"><button type="button" aria-label="Show screenshot 1: Home page hero with the export routes drawing"><img src="eg-1.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Company story section"><img src="eg-2.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Calendar of fruits and vegetables"><img src="eg-3.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Vision and mission section"><img src="eg-4.jpg" width="1120" height="700" alt="" loading="lazy"></button></div>
+    <p class="note">Screenshots of the real site</p>
+  </div></div>
+</div></section>
+
+<!-- 04 ALUGLASS -->
+<style>#aluglass h2{font-family:"Alexandria",var(--body);font-weight:800;letter-spacing:-.04em}#aluglass h2 span{font-weight:400;color:var(--acc)}</style>
+<section class="proj" id="aluglass" data-theme="aluglass" data-name="04 AluGlass"><div class="wrap">
+  <div class="copy rv">
+    <span class="num">04 / 05</span>
+    <h2>AluGlass <span>Egypt</span></h2>
+    <p class="kind">Company website for an aluminium and glass facade contractor</p>
+    <p class="d">The website of AluGlass Egypt, a company that designs and installs aluminium and glass facades, with 14+ years of expertise and 100+ executed projects.</p>
+    <ul class="pts">
+      <li>Three systems presented in detail: curtain walls, aluminium doors and windows.</li>
+      <li>Projects gallery for banks, ministries and technology companies, filtered by sector.</li>
+      <li>Green particles that gather into a tower, a door and a window as you scroll.</li>
+      <li>Arabic and English, with a quote request on every page.</li>
+    </ul>
+    <ul class="tags"><li class="st">Company website</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Canvas animation</li></ul>
+  </div>
+  <div class="stage flat rv"><div class="gal">
+    <div class="browser"><div class="top"><i></i><i></i><i></i><span>aluglass-egypt.com/site</span></div>
+      <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="ag-1.jpg" width="1120" height="700" alt="Home page hero with the particle tower"><img src="ag-2.jpg" width="1120" height="700" alt="Home page product systems" loading="lazy"><img src="ag-3.jpg" width="1120" height="700" alt="Products page" loading="lazy"><img src="ag-4.jpg" width="1120" height="700" alt="Projects page" loading="lazy"><img src="ag-5.jpg" width="1120" height="700" alt="About page with company figures" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
+    <div class="thumbs" style="--n:5"><button type="button" aria-label="Show screenshot 1: Home page hero with the particle tower"><img src="ag-1.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Home page product systems"><img src="ag-2.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Products page"><img src="ag-3.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Projects page"><img src="ag-4.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 5: About page with company figures"><img src="ag-5.jpg" width="1120" height="700" alt="" loading="lazy"></button></div>
+    <p class="note">Screenshots of the real site</p>
+  </div></div>
+</div></section>
+
+<!-- 05 IT -->
+<style>
+#it h2{font-family:var(--mono);font-weight:700;font-size:clamp(28px,3.8vw,48px);letter-spacing:-.04em}
+#it h2::after{content:"_";color:var(--acc);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.term{background:#050912;border:1px solid rgba(211,225,255,.18);border-radius:14px;overflow:hidden;box-shadow:0 40px 70px -30px #000;font:400 13px/1.7 var(--mono);color:#d3e1ff}
+.term .tb{padding:9px 14px;background:#0e1730;color:#8192b8;font-size:11px}
+.term pre{margin:0;padding:16px;white-space:pre-wrap;word-break:break-word;font:inherit;min-height:300px}
+.term pre span{display:block}
+.proj.in .term pre span{animation:ln .35s both;animation-delay:calc(var(--i)*.45s)}
+@keyframes ln{from{opacity:0;transform:translateX(-8px)}}
+.term .ok{color:#52e0a4}.term .am{color:#ffb224}.term .dm{color:#8192b8}
+</style>
+<section class="proj" id="it" data-theme="it" data-name="05 Backups"><div class="wrap">
+  <div class="copy rv">
+    <span class="num">05 / 05</span>
+    <h2>Office backup system</h2>
+    <p class="kind">IT automation for a company's office PCs</p>
+    <p class="d">The quiet project nobody sees until a file goes missing. A set of scripts that keeps a copy of each day's work from every office PC on the server, and keeps each PC able to roll back by itself.</p>
+    <ul class="pts">
+      <li>The server pulls only the files created or changed today, from every drive, into a folder per day.</li>
+      <li>Runs continuously, so a change is picked up right away. Mail archives are skipped.</li>
+      <li>Each PC takes a daily shadow copy at 9 AM or at start-up, with a restore point.</li>
+      <li>Each PC can roll back by itself from its own restore points.</li>
+    </ul>
+    <ul class="tags"><li class="st">In daily use</li><li>Windows</li><li>Batch scripting</li><li>Network shares</li><li>Shadow copies</li></ul>
+  </div>
+  <div class="stage rv"><div class="dev">
+    <div class="term">
+      <div class="tb">backup-server — pull_today</div>
+<pre><span style="--i:0" class="dm">:: illustrative output</span><span style="--i:1"><b class="am">&gt;</b> pull_today  PC-ACCOUNTS</span><span style="--i:2" class="dm">  connecting to share ...</span><span style="--i:3" class="ok">  connected</span><span style="--i:4">  scanning drives C: D: E:</span><span style="--i:5">  filter: modified today, skip mail archives</span><span style="--i:6">  D:\Reports\shipments.xlsx <b class="ok">copied</b></span><span style="--i:7">  D:\Scans\invoice-scan.pdf <b class="ok">copied</b></span><span style="--i:8" class="ok">  saved to \Backups\PC-ACCOUNTS\today</span><span style="--i:9" class="am">  watching for changes ...</span></pre>
+    </div>
+  </div></div>
+</div></section>
+</main>
+
+<style>
+.exp{padding:clamp(60px,9vw,120px) 0 0}
+.tl{display:grid;gap:0;border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:210px 1fr;gap:8px 30px;padding:20px 0;border-bottom:1px solid var(--line);transition:padding .3s}
+.job:hover{padding-left:12px}
+.job time{font:400 13px/1.5 var(--mono);color:var(--mute)}
+.job h3{font:700 19px/1.25 var(--display);letter-spacing:-.02em}.job h3 small{font:600 14px var(--body);color:var(--acc);margin-left:8px;letter-spacing:0}
+.job p{color:var(--mute);font-size:15.5px;max-width:68ch;margin-top:4px}
+.edu{margin-top:26px;color:var(--mute);font-size:15.5px}.edu b{color:var(--ink)}
+@media(max-width:700px){.job{grid-template-columns:1fr}}
+</style>
+<section class="exp" id="experience" data-theme="base" data-name="Experience"><div class="wrap">
+  <p class="eyebrow">Experience</p>
+  <h2 class="sec-h">Where I have kept things running.</h2>
+  <div class="tl">
+    <div class="job rv"><time>May 2026 – Present<br>Full-time</time><div><h3>Egygreen<small>IT Specialist</small></h3><p>Day-to-day IT operations: network, shared resources, endpoints and printers. Connected two company branches and support Odoo ERP users.</p></div></div>
+    <div class="job rv"><time>May 2026 – Present<br>Part-time</time><div><h3>Fresh Yard<small>IT Specialist</small></h3><p>Own the company's IT end to end, support Odoo ERP users and manage its LinkedIn page and digital presence.</p></div></div>
+    <div class="job rv"><time>Aug 2024 – May 2026</time><div><h3>Al-Farouk Islamic Language School<small>IT Specialist</small></h3><p>Designed and ran the school network, Windows Server environment and local domain.</p></div></div>
+    <div class="job rv"><time>Jun 2019 – Present<br>Contract</time><div><h3>Mamdouh Abou El-Soud Accounting &amp; Auditing<small>IT Support Specialist</small></h3><p>Built and maintain the network. Administer a local domain with an on-premises Exchange mail server, business email and domains.</p></div></div>
+    <div class="job rv"><time>May 2021 – Present<br>Contract</time><div><h3>Zarrouk Salawi &amp; Co<small>IT Support Specialist</small></h3><p>Internal network, business email and domain services. Built and maintain the company website.</p></div></div>
+    <div class="job rv"><time>Mar 2022 – Present<br>Contract</time><div><h3>BrandNewAds<small>IT Support Specialist</small></h3><p>Device maintenance and repair. Email accounts, domains and hosting through cPanel.</p></div></div>
+    <div class="job rv"><time>Jan 2022 – Feb 2026</time><div><h3>Glassmetal<small>IT Support Specialist</small></h3><p>Built and administered the server and local domain, joined all company devices to it and restored CCTV coverage.</p></div></div>
+    <div class="job rv"><time>Jan 2026 – May 2026</time><div><h3>Al Safwa Language School<small>IT Support Specialist</small></h3><p>Preventive and corrective maintenance on school computers and daily user support.</p></div></div>
+    <div class="job rv"><time>Mar 2023 – Feb 2024</time><div><h3>PremiumFoodRG<small>IT Support Specialist</small></h3><p>Designed and implemented the internal LAN connecting company devices and shared resources.</p></div></div>
+  </div>
+  <p class="edu"><b>Education.</b> Bachelor's degree in Business Information Systems, Higher Institute of Cooperative Studies, Giza, 2019 – 2023.</p>
+</div></section>
+
+
+<style>
+.contact{padding:clamp(60px,9vw,110px) 0 36px}
+.cbox{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(26px,4vw,52px);border:1px solid var(--line);border-radius:26px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 14%,var(--card)),var(--card) 60%);position:relative;overflow:hidden}
+.cbox::before{content:"";position:absolute;width:340px;height:340px;right:-120px;top:-140px;border-radius:50%;background:color-mix(in srgb,var(--acc) 30%,transparent);filter:blur(70px)}
+.cbox>*{position:relative}
+.contact h2{font:800 clamp(28px,3.6vw,44px)/1.1 var(--display);letter-spacing:-.025em;margin:12px 0 14px}
+.contact h2 em{font-style:normal;color:var(--acc)}
+.contact p{color:var(--mute);max-width:46ch;font-size:16.5px}
+.av{display:inline-flex;align-items:center;gap:9px;margin-top:20px;font:700 12px var(--mono);padding:8px 12px;border:1px solid var(--line);border-radius:99px}
+.av i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 #3ddc84;animation:ping 2s infinite}
+@keyframes ping{to{box-shadow:0 0 0 9px transparent}}
+.crows{display:grid;gap:10px}
+.crow{display:flex;align-items:center;gap:14px;padding:15px 16px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:color-mix(in srgb,var(--bg) 55%,transparent);transition:transform .25s,border-color .25s}
+a.crow:hover{transform:translateX(6px);border-color:var(--acc)}
+.crow svg{width:40px;height:40px;padding:10px;border-radius:12px;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc);flex:none}
+.crow small{display:block;font:400 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.crow b{font-weight:600;font-size:16px;word-break:break-word}
+.crow span.go{margin-left:auto;color:var(--acc);font-size:18px}
+@media(max-width:800px){.cbox{grid-template-columns:1fr}}
+footer{margin-top:clamp(36px,6vw,64px);padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font:400 12px var(--mono);color:var(--mute)}
+</style>
+<section class="contact" id="contact" data-theme="base" data-name="Contact"><div class="wrap">
+  <div class="cbox rv">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Have a site, an app or a network that needs <em>someone?</em></h2>
+      <p>I take freelance and part-time work in web development, Flutter apps and IT. Tell me what you are building or what keeps breaking.</p>
+      <span class="av"><i></i>Open to freelance and part-time work</span>
+    </div>
+    <div class="crows">
+      <a class="crow" href="mailto:ziyadk35@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><small>Email</small><b>ziyadk35@gmail.com</b></div><span class="go">→</span></a>
+      <a class="crow" href="tel:+201123086882"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><small>Phone</small><b>+20 112 308 6882</b></div><span class="go">→</span></a>
+      <div class="crow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Location</small><b>Shubra El Kheima, Qalyubia, Egypt</b></div></div>
+    </div>
+  </div>
+  <footer><span>Designed &amp; developed by Eng. Ziyad Khaled</span><a href="#top">Back to the top ↑</a></footer>
+</div></section>
+
+<script>
+document.documentElement.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches, $=q=>document.querySelector(q), $$=q=>[...document.querySelectorAll(q)];
+// skin morph: the section crossing the middle of the screen sets the page theme
+const now=$('#now');
+const themeIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target.dataset.theme;
+  if(t==='base')delete document.body.dataset.theme;else document.body.dataset.theme=t;now.textContent=e.target.dataset.name}),{rootMargin:'-45% 0px -45% 0px'});
+$$('[data-theme]').forEach(s=>themeIO.observe(s));
+// reveal
+const rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvIO.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+$$('.rv,.proj').forEach(el=>rvIO.observe(el));
+// progress bar
+const bar=$('#bar');addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+// rotating word
+const words=['websites','Flutter apps','Node.js back ends','office networks','backup systems'],rot=$('#rot');let wi=0;
+if(!reduce)setInterval(()=>{rot.classList.add('out');setTimeout(()=>{rot.textContent=words[wi=(wi+1)%words.length];rot.classList.remove('out')},300)},2200);
+// tilt
+if(!reduce&&matchMedia('(hover:hover)').matches)$$('.stage:not(.flat)').forEach(st=>{const d=st.querySelector('.dev');
+  st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;d.style.transform=`rotateY(${x*12}deg) rotateX(${-y*10}deg)`});
+  st.addEventListener('pointerleave',()=>d.style.transform='')});
+// galleries: native scroll-snap track + thumbnails, arrows, keys, gentle auto-advance
+$$('.gal').forEach(g=>{const t=g.querySelector('.track'),th=[...g.querySelectorAll('.thumbs button')],n=th.length;let cur=0,vis=false,hold=false;
+  const go=i=>{cur=(i+n)%n;t.scrollTo({left:cur*t.clientWidth,behavior:reduce?'auto':'smooth'})};
+  const mark=()=>{cur=Math.round(t.scrollLeft/t.clientWidth);th.forEach((b,i)=>b.classList.toggle('on',i===cur))};
+  th.forEach((b,i)=>b.addEventListener('click',()=>go(i)));t.addEventListener('scroll',mark,{passive:true});mark();
+  g.querySelector('.pv').addEventListener('click',()=>go(cur-1));g.querySelector('.nx').addEventListener('click',()=>go(cur+1));
+  t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+  ['pointerenter','focusin'].forEach(ev=>g.addEventListener(ev,()=>hold=true));['pointerleave','focusout'].forEach(ev=>g.addEventListener(ev,()=>hold=false));
+  new IntersectionObserver(es=>vis=es[0].isIntersecting,{threshold:.6}).observe(g);
+  if(!reduce)setInterval(()=>{if(vis&&!hold)go(cur+1)},3800)});
+</script>
+</body>
+</html>
