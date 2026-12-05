@@ -75,7 +75,7 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
 .stats b{font:800 clamp(28px,3.4vw,42px)/1 var(--display);letter-spacing:-.03em;display:block}
 .stats span{color:var(--mute);font-size:14px;line-height:1.35;display:block;margin-top:6px}
 @media(max-width:520px){.stats{grid-template-columns:1fr 1fr 1fr;gap:10px}}
-.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:clamp(26px,5vw,58px)}
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding-top:clamp(24px,3vw,36px);border-top:1px solid var(--line);margin-top:clamp(30px,5vw,58px)}
 .sw{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:104px;padding:14px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;overflow:hidden;border:1px solid rgba(255,255,255,.12);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;animation:rise .8s both;animation-delay:calc(.25s + var(--i)*.07s)}
 .sw small{font:400 11px/1.3 var(--mono);opacity:.8;margin-top:4px}
 .sw em{position:absolute;top:12px;left:14px;font:700 11px var(--mono);font-style:normal;opacity:.7}
@@ -92,8 +92,7 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
   <div class="hbtn"><a class="btn" href="#work">See my work</a><a class="btn gh" href="#contact">Get in touch</a></div>
   </div>
   <div class="col" aria-hidden="true"><img class="b1" src="ag-1.jpg" width="1120" height="700" alt=""><img class="b2" src="fy-1.jpg" width="1120" height="700" alt=""><img class="b3" src="dz-2.jpg" width="540" height="1206" alt=""></div></div>
-  <div class="stats"><div><b>7+</b><span>years in IT, since 2019</span></div><div><b>9</b><span>companies and schools supported</span></div><div><b>7</b><span>websites and apps built</span></div></div>
-  <div class="swatches" aria-label="Projects">
+    <div class="swatches" aria-label="Projects">
     <a class="sw" style="--i:0;background:#9d1b1b;color:#fffcf5" href="#dozo"><em>01</em>Dozo Café<small>Flutter app + back end</small></a>
     <a class="sw" style="--i:1;background:#14245a;color:#fff" href="#freshyard"><em>02</em>Fresh Yard<small>Company site</small></a>
     <a class="sw" style="--i:2;background:#0f3d2e;color:#bfe873" href="#egygreen"><em>03</em>EgyGreen<small>Export site</small></a>
