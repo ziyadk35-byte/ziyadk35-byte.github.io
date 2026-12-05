@@ -71,10 +71,10 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
 .col .b3{right:7%;bottom:0;width:25%;border-radius:20px;border:5px solid #0c0c0f;animation:fl 6s ease-in-out -4s infinite}
 @keyframes fl{50%{translate:0 -12px}}
 @media(max-width:860px){.hgrid{grid-template-columns:1fr}.col{max-width:520px}}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(30px,4vw,48px);padding-top:22px;border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(30px,4vw,48px);padding-top:22px;border-top:1px solid var(--line)}
 .stats b{font:800 clamp(28px,3.4vw,42px)/1 var(--display);letter-spacing:-.03em;display:block}
 .stats span{color:var(--mute);font-size:14px;line-height:1.35;display:block;margin-top:6px}
-@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.stats{grid-template-columns:1fr 1fr 1fr;gap:10px}}
 .swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:clamp(26px,5vw,58px)}
 .sw{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:104px;padding:14px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;overflow:hidden;border:1px solid rgba(255,255,255,.12);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;animation:rise .8s both;animation-delay:calc(.25s + var(--i)*.07s)}
 .sw small{font:400 11px/1.3 var(--mono);opacity:.8;margin-top:4px}
@@ -92,7 +92,7 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
   <div class="hbtn"><a class="btn" href="#work">See my work</a><a class="btn gh" href="#contact">Get in touch</a></div>
   </div>
   <div class="col" aria-hidden="true"><img class="b1" src="ag-1.jpg" width="1120" height="700" alt=""><img class="b2" src="fy-1.jpg" width="1120" height="700" alt=""><img class="b3" src="dz-2.jpg" width="540" height="1206" alt=""></div></div>
-  <div class="stats"><div><b>7+</b><span>years in IT, since 2019</span></div><div><b>9</b><span>companies and schools supported</span></div><div><b>7</b><span>websites and apps built</span></div><div><b>2</b><span>tracks trained: MCSA, CCNA</span></div></div>
+  <div class="stats"><div><b>7+</b><span>years in IT, since 2019</span></div><div><b>9</b><span>companies and schools supported</span></div><div><b>7</b><span>websites and apps built</span></div></div>
   <div class="swatches" aria-label="Projects">
     <a class="sw" style="--i:0;background:#9d1b1b;color:#fffcf5" href="#dozo"><em>01</em>Dozo Café<small>Flutter app + back end</small></a>
     <a class="sw" style="--i:1;background:#14245a;color:#fff" href="#freshyard"><em>02</em>Fresh Yard<small>Company site</small></a>
@@ -241,7 +241,7 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
     <ul class="tags"><li class="st">Company website</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
   </div>
   <div class="stage flat rv"><div class="gal">
-    <div class="browser"><div class="top"><i></i><i></i><i></i><span>fresh-yard.com</span></div>
+    <div class="browser"><div class="top"><i></i><i></i><i></i></div>
       <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="fy-1.jpg" width="1120" height="700" alt="Home page hero with the in-season card"><img src="fy-2.jpg" width="1120" height="700" alt="Home page slider and company statement" loading="lazy"><img src="fy-3.jpg" width="1120" height="700" alt="Seasonal calendar page" loading="lazy"><img src="fy-4.jpg" width="1120" height="700" alt="Product ranges and certificates" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
     <div class="thumbs" style="--n:4"><button type="button" aria-label="Show screenshot 1: Home page hero with the in-season card"><img src="fy-1.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Home page slider and company statement"><img src="fy-2.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Seasonal calendar page"><img src="fy-3.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Product ranges and certificates"><img src="fy-4.jpg" width="1120" height="700" alt="" loading="lazy"></button></div>
     <p class="note">Screenshots of the real site</p>
@@ -265,7 +265,7 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
     <ul class="tags"><li class="st">Company website</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SVG animation</li></ul>
   </div>
   <div class="stage flat rv"><div class="gal">
-    <div class="browser"><div class="top"><i></i><i></i><i></i><span>egygreen.com</span></div>
+    <div class="browser"><div class="top"><i></i><i></i><i></i></div>
       <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="eg-1.jpg" width="1120" height="700" alt="Home page hero with the export routes drawing"><img src="eg-2.jpg" width="1120" height="700" alt="Company story section" loading="lazy"><img src="eg-3.jpg" width="1120" height="700" alt="Calendar of fruits and vegetables" loading="lazy"><img src="eg-4.jpg" width="1120" height="700" alt="Vision and mission section" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
     <div class="thumbs" style="--n:4"><button type="button" aria-label="Show screenshot 1: Home page hero with the export routes drawing"><img src="eg-1.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Company story section"><img src="eg-2.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Calendar of fruits and vegetables"><img src="eg-3.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Vision and mission section"><img src="eg-4.jpg" width="1120" height="700" alt="" loading="lazy"></button></div>
     <p class="note">Screenshots of the real site</p>
@@ -289,7 +289,7 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
     <ul class="tags"><li class="st">Company website</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Canvas animation</li></ul>
   </div>
   <div class="stage flat rv"><div class="gal">
-    <div class="browser"><div class="top"><i></i><i></i><i></i><span>aluglass-egypt.com/site</span></div>
+    <div class="browser"><div class="top"><i></i><i></i><i></i></div>
       <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="ag-1.jpg" width="1120" height="700" alt="Home page hero with the particle tower"><img src="ag-2.jpg" width="1120" height="700" alt="Home page product systems" loading="lazy"><img src="ag-3.jpg" width="1120" height="700" alt="Products page" loading="lazy"><img src="ag-4.jpg" width="1120" height="700" alt="Projects page" loading="lazy"><img src="ag-5.jpg" width="1120" height="700" alt="About page with company figures" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
     <div class="thumbs" style="--n:5"><button type="button" aria-label="Show screenshot 1: Home page hero with the particle tower"><img src="ag-1.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Home page product systems"><img src="ag-2.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Products page"><img src="ag-3.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Projects page"><img src="ag-4.jpg" width="1120" height="700" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 5: About page with company figures"><img src="ag-5.jpg" width="1120" height="700" alt="" loading="lazy"></button></div>
     <p class="note">Screenshots of the real site</p>
