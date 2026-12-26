@@ -12,7 +12,7 @@
 @property --bg{syntax:"<color>";inherits:true;initial-value:#0a0c12}@property --ink{syntax:"<color>";inherits:true;initial-value:#eef1f7}@property --acc{syntax:"<color>";inherits:true;initial-value:#7c9cff}@property --mute{syntax:"<color>";inherits:true;initial-value:#98a0b3}
 :root{--bg:#0a0c12;--ink:#eef1f7;--mute:#98a0b3;--acc:#7c9cff;--card:#131722;--line:rgba(238,241,247,.13);--display:"Plus Jakarta Sans","Figtree",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:dark}
 body[data-theme="dozo"]{--bg:#9d1b1b;--ink:#fffcf5;--mute:#f1cdc4;--acc:#f6dcaa;--card:#b32a2a;--line:rgba(255,252,245,.24)}
-body[data-theme="freshyard"]{--bg:#f1f6f0;--ink:#14245a;--mute:#55607f;--acc:#12924a;--card:#ffffff;--line:rgba(20,36,90,.15)}
+body[data-theme="freshyard"]{--bg:#f3f6fc;--ink:#10295c;--mute:#55627f;--acc:#1c5bd0;--card:#ffffff;--line:rgba(16,41,92,.15)}
 body[data-theme="egygreen"]{--bg:#0f3d2e;--ink:#f1f6e8;--mute:#a8c6b3;--acc:#bfe873;--card:#15493a;--line:rgba(241,246,232,.2)}
 body[data-theme="aluglass"]{--bg:#0c110e;--ink:#eef3ea;--mute:#9aa89c;--acc:#86d63f;--card:#151c17;--line:rgba(238,243,234,.16)}
 body[data-theme="it"]{--bg:#090e1c;--ink:#d3e1ff;--mute:#8192b8;--acc:#ffb224;--card:#111a30;--line:rgba(211,225,255,.16)}
@@ -91,7 +91,7 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
   <p class="lead">Since 2019 I have kept schools, accounting firms and private companies running: networks, servers, firewalls and backups. On the same desk I build business websites and a production Flutter app with a Node.js back end.</p>
   <div class="hbtn"><a class="btn" href="#work">See my work</a><a class="btn gh" href="#contact">Get in touch</a></div>
   </div>
-  <div class="col" aria-hidden="true"><img class="b1" src="ag-1.jpg" width="1280" height="715" alt=""><img class="b2" src="fy-1.jpg" width="1280" height="715" alt=""><img class="b3" src="dz-2.jpg" width="540" height="1206" alt=""></div></div>
+  <div class="col" aria-hidden="true"><img class="b1" src="ag-1.jpg" width="1280" height="715" alt=""><img class="b2" src="fy-1.jpg" width="1354" height="756" alt=""><img class="b3" src="dz-2.jpg" width="540" height="1206" alt=""></div></div>
     <div class="swatches" aria-label="Projects">
     <a class="sw" style="--i:0;background:#9d1b1b;color:#fffcf5" href="#dozo"><em>01</em>Dozo Café<small>Flutter app + back end</small></a>
     <a class="sw" style="--i:1;background:#14245a;color:#fff" href="#freshyard"><em>02</em>Fresh Yard<small>Company site</small></a>
@@ -158,13 +158,14 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
 .browser .top span{flex:1;margin-left:8px;background:#fff;border-radius:6px;padding:4px 10px;font:400 11px var(--mono);color:#666;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gal{min-width:0}
 .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:-3px}.track::-webkit-scrollbar{display:none}
-.track img{flex:0 0 100%;width:100%;min-width:0;height:auto;aspect-ratio:1280/715;object-fit:cover;scroll-snap-align:start;display:block}
+.track img{flex:0 0 100%;width:100%;min-width:0;height:auto;aspect-ratio:1354/756;object-fit:cover;scroll-snap-align:start;display:block}
 .gwrap{position:relative}
 .gwrap>button{position:absolute;top:50%;translate:0 -50%;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:18px;cursor:pointer;transition:background .2s}
 .gwrap>button:hover{background:rgba(0,0,0,.8)}.gwrap>.pv{left:10px}.gwrap>.nx{right:10px}
 .thumbs{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:8px;margin-top:12px}
 .thumbs button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:none;cursor:pointer;opacity:.55;transition:opacity .25s,border-color .25s,transform .25s}
-.thumbs button img{display:block;width:100%;height:auto;aspect-ratio:1280/715;object-fit:cover}
+.thumbs button img{display:block;width:100%;height:auto;aspect-ratio:1354/756;object-fit:cover}
+@media(max-width:560px){.thumbs.many{grid-template-columns:repeat(4,1fr)}}
 .thumbs button:hover{opacity:.9;transform:translateY(-3px)}.thumbs button.on{opacity:1;border-color:var(--acc)}
 @media(max-width:860px){.proj .wrap,.proj:nth-of-type(even) .wrap{grid-template-columns:1fr}.proj:nth-of-type(even) .copy{order:0}}
 </style>
@@ -230,19 +231,20 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
     <span class="num">02 / 05</span>
     <h2>Fresh Yard</h2>
     <p class="kind">Company website for a fresh produce exporter</p>
-    <p class="d">The website of Fresh Yard, an Egyptian exporter that supplies importers, wholesalers and supermarket chains with fresh and frozen fruit and vegetables.</p>
+    <p class="d">The website of Fresh Yard, an Egyptian exporter that supplies importers, wholesalers and supermarket chains with fresh produce, tracked along the cold chain from farm to port.</p>
     <ul class="pts">
-      <li>Three product ranges: fresh fruits, fresh vegetables and frozen.</li>
-      <li>A page for every product with its season, packing and photo gallery.</li>
-      <li>Seasonal calendar showing when each crop is available, with the current month highlighted.</li>
-      <li>"In season now" card on the home page and a quote request form.</li>
+      <li>Home page with a product slider that shows which crops are in season now.</li>
+      <li>Products list with a month-by-month season bar, varieties and packing options for each crop.</li>
+      <li>A page for every product with a photo gallery, each variety's season and the packing sizes.</li>
+      <li>Seasonal calendar: pick a month to see what ships then, or read the whole year at a glance.</li>
+      <li>About page with the company's vision, mission and quality certificates.</li>
     </ul>
     <ul class="tags"><li class="st">Company website</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
   </div>
   <div class="stage flat rv"><div class="gal">
     <div class="browser"><div class="top"><i></i><i></i><i></i></div>
-      <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="fy-1.jpg" width="1280" height="715" alt="Home page with the in-season card"><img src="fy-2.jpg" width="1280" height="715" alt="Product ranges: fresh fruits, fresh vegetables and frozen" loading="lazy"><img src="fy-3.jpg" width="1280" height="715" alt="Fresh fruits catalogue" loading="lazy"><img src="fy-4.jpg" width="1280" height="715" alt="Oranges product page with varieties, season and packing" loading="lazy"><img src="fy-5.jpg" width="1280" height="715" alt="Seasonal calendar with the current month highlighted" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
-    <div class="thumbs" style="--n:5"><button type="button" aria-label="Show screenshot 1: Home page with the in-season card"><img src="fy-1.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Product ranges: fresh fruits, fresh vegetables and frozen"><img src="fy-2.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Fresh fruits catalogue"><img src="fy-3.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Oranges product page with varieties, season and packing"><img src="fy-4.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 5: Seasonal calendar with the current month highlighted"><img src="fy-5.jpg" width="1280" height="715" alt="" loading="lazy"></button></div>
+      <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="fy-1.jpg" width="1354" height="756" alt="Home page with the product slider and season status"><img src="fy-2.jpg" width="1354" height="756" alt="What we export: the product grid" loading="lazy"><img src="fy-3.jpg" width="1354" height="756" alt="Products list with month-by-month season bars" loading="lazy"><img src="fy-4.jpg" width="1354" height="756" alt="Oranges product page with gallery, varieties and packing" loading="lazy"><img src="fy-5.jpg" width="1354" height="756" alt="Seasonal calendar: what ships this month" loading="lazy"><img src="fy-6.jpg" width="1354" height="756" alt="Seasonal calendar: the year at a glance" loading="lazy"><img src="fy-7.jpg" width="1354" height="756" alt="About page" loading="lazy"><img src="fy-8.jpg" width="1354" height="756" alt="Vision, mission and quality certificates" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
+    <div class="thumbs many" style="--n:8"><button type="button" aria-label="Show screenshot 1: Home page with the product slider and season status"><img src="fy-1.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: What we export: the product grid"><img src="fy-2.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Products list with month-by-month season bars"><img src="fy-3.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Oranges product page with gallery, varieties and packing"><img src="fy-4.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 5: Seasonal calendar: what ships this month"><img src="fy-5.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 6: Seasonal calendar: the year at a glance"><img src="fy-6.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 7: About page"><img src="fy-7.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 8: Vision, mission and quality certificates"><img src="fy-8.jpg" width="1354" height="756" alt="" loading="lazy"></button></div>
     <p class="note">Screenshots of the real site</p>
   </div></div>
 </div></section>
@@ -256,17 +258,18 @@ nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
     <p class="kind">Company website for a fruit and vegetable exporter</p>
     <p class="d">The website of Egygreen, which has packed and exported fresh Egyptian produce since 2003 from its own pack-house in Sadat City to markets around the world.</p>
     <ul class="pts">
-      <li>Home page with a live drawing of the export routes and a product gallery.</li>
-      <li>Product catalogue with varieties, season, packing and photos for each crop.</li>
+      <li>Home page with a live drawing of the export routes and a gallery of the products.</li>
+      <li>"Where freshness begins": a look at the farms behind the produce.</li>
+      <li>Product pages with varieties, season months, packing and a photo gallery.</li>
       <li>Calendar of fruits and vegetables with the current month highlighted.</li>
-      <li>Quality page with the company's certificates, and a contact page.</li>
+      <li>Quality page with the company's certificates.</li>
     </ul>
     <ul class="tags"><li class="st">Company website</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SVG animation</li></ul>
   </div>
   <div class="stage flat rv"><div class="gal">
     <div class="browser"><div class="top"><i></i><i></i><i></i></div>
-      <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="eg-1.jpg" width="1280" height="715" alt="Home page with the export routes drawing and product gallery"><img src="eg-2.jpg" width="1280" height="715" alt="Where freshness begins: the farms behind the produce" loading="lazy"><img src="eg-3.jpg" width="1280" height="715" alt="Products catalogue with season months" loading="lazy"><img src="eg-4.jpg" width="1280" height="715" alt="Strawberries product page with varieties, packing and gallery" loading="lazy"><img src="eg-5.jpg" width="1280" height="715" alt="Calendar of fruits and vegetables" loading="lazy"><img src="eg-6.jpg" width="1280" height="715" alt="Quality page with the certificates" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
-    <div class="thumbs" style="--n:6"><button type="button" aria-label="Show screenshot 1: Home page with the export routes drawing and product gallery"><img src="eg-1.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Where freshness begins: the farms behind the produce"><img src="eg-2.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Products catalogue with season months"><img src="eg-3.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Strawberries product page with varieties, packing and gallery"><img src="eg-4.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 5: Calendar of fruits and vegetables"><img src="eg-5.jpg" width="1280" height="715" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 6: Quality page with the certificates"><img src="eg-6.jpg" width="1280" height="715" alt="" loading="lazy"></button></div>
+      <div class="gwrap"><div class="track" tabindex="0" aria-label="Screenshots, use left and right arrow keys"><img src="eg-1.jpg" width="1354" height="756" alt="Home page with the export routes drawing"><img src="eg-2.jpg" width="1354" height="756" alt="Product gallery on the home page" loading="lazy"><img src="eg-3.jpg" width="1354" height="756" alt="Company story since 2003" loading="lazy"><img src="eg-4.jpg" width="1354" height="756" alt="Where freshness begins: the farms behind the produce" loading="lazy"><img src="eg-5.jpg" width="1354" height="756" alt="Featured products with season months" loading="lazy"><img src="eg-6.jpg" width="1354" height="756" alt="Strawberries product page with varieties, packing and gallery" loading="lazy"><img src="eg-7.jpg" width="1354" height="756" alt="Calendar of fruits and vegetables" loading="lazy"><img src="eg-8.jpg" width="1354" height="756" alt="Quality page with the certificates" loading="lazy"></div><button type="button" class="pv" aria-label="Previous screenshot">‹</button><button type="button" class="nx" aria-label="Next screenshot">›</button></div></div>
+    <div class="thumbs many" style="--n:8"><button type="button" aria-label="Show screenshot 1: Home page with the export routes drawing"><img src="eg-1.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 2: Product gallery on the home page"><img src="eg-2.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 3: Company story since 2003"><img src="eg-3.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 4: Where freshness begins: the farms behind the produce"><img src="eg-4.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 5: Featured products with season months"><img src="eg-5.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 6: Strawberries product page with varieties, packing and gallery"><img src="eg-6.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 7: Calendar of fruits and vegetables"><img src="eg-7.jpg" width="1354" height="756" alt="" loading="lazy"></button><button type="button" aria-label="Show screenshot 8: Quality page with the certificates"><img src="eg-8.jpg" width="1354" height="756" alt="" loading="lazy"></button></div>
     <p class="note">Screenshots of the real site</p>
   </div></div>
 </div></section>
